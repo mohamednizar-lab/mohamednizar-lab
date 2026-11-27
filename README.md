@@ -10,3 +10,6 @@ I'm a full-stack developer from Egypt. I build e-commerce and business systems w
 
 ## Tech
 React, TypeScript, Tailwind CSS, C#, ASP.NET Core, Entity Framework, SQL Server, Python (FastAPI)
+
+## Contact
+Contact: [LinkedIn](https://www.linkedin.com/in/mohamed-nizar-237742243/)
